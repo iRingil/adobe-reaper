@@ -1,6 +1,6 @@
 name: CI
 
-# The app uses Windows-only APIs, so everything runs on Windows.
+# The app uses Windows-only APIs, so the builds run on Windows.
 permissions:
   contents: read
 
@@ -28,7 +28,7 @@ env:
   CARGO_TERM_COLOR: always
 
 jobs:
-  check:
+  build:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v7
@@ -37,14 +37,7 @@ jobs:
         uses: dtolnay/rust-toolchain@master
         with:
           toolchain: stable
-          components: rustfmt, clippy
       - uses: Swatinem/rust-cache@v2
-      - name: rustfmt
-        run: cargo fmt --check
-      - name: Clippy
-        run: cargo clippy --all-targets --locked -- -D warnings
-      - name: Tests
-        run: cargo test --locked
       - name: Release build
         run: cargo build --release --locked
 

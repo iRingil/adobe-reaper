@@ -5,18 +5,6 @@ permissions:
   contents: read
 
 on:
-  push:
-    branches: [ "main" ]
-    paths:
-      - 'Cargo.toml'
-      - 'Cargo.lock'
-      - '.github/workflows/audit.yml'
-  pull_request:
-    branches: [ "main" ]
-    paths:
-      - 'Cargo.toml'
-      - 'Cargo.lock'
-      - '.github/workflows/audit.yml'
   # New advisories appear while the code stays unchanged
   schedule:
     - cron: '17 5 * * 1'

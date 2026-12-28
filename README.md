@@ -17,6 +17,12 @@
     <a href="https://github.com/iRingil/adobe-reaper/actions/workflows/github-code-scanning/codeql">
         <img src="https://github.com/iRingil/adobe-reaper/actions/workflows/github-code-scanning/codeql/badge.svg" alt="CodeQL">
     </a>
+    <a href="https://github.com/iRingil/adobe-reaper/actions/workflows/lint.yml">
+        <img src="https://github.com/iRingil/adobe-reaper/actions/workflows/lint.yml/badge.svg" alt="Lint">
+    </a>
+    <a href="https://github.com/iRingil/adobe-reaper/actions/workflows/test.yml">
+        <img src="https://github.com/iRingil/adobe-reaper/actions/workflows/test.yml/badge.svg" alt="Test">
+    </a>
     <a href="https://github.com/iRingil/adobe-reaper/actions/workflows/ci.yml">
         <img src="https://github.com/iRingil/adobe-reaper/actions/workflows/ci.yml/badge.svg" alt="CI">
     </a>
